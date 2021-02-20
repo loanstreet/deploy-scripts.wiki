@@ -19,9 +19,11 @@ $ sudo apt install python3-venv
 ```
 
 # Create a fresh Django project
-Then we create a virtual environment and initialize a basic Django project
+Then we create a virtual environment and initialize a basic Django project. We also add our SSH key to our own authorized_keys file since we are doing the demo deployment on our local machine instead of a remote server
 
 ```bash
+# Add your SSH public key to allow access to your own user account
+$ cat ~/.ssh/id_rsa.pub >> ~/.ssh/authorized_keys
 # We start by creating a directory for the demo
 $ cd ~ && mkdir ds_test && cd ds_test
 # Following which we initialize a pyvenv environment in the directory
