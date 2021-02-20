@@ -12,7 +12,7 @@ If you already have an existing project, you can skip to [step 4](#install-deplo
 8. [Dockerization (optional)](#dockerization)
 
 # Installing python venv
-First, we need to install python virtualenv. On Debian or Ubunutu Linux, we start by installing the python3-venv package
+First, we need to install python virtualenv. On Debian or Ubuntu Linux, we start by installing the python3-venv package
 
 ```bash
 $ sudo apt install python3-venv
