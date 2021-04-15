@@ -67,7 +67,7 @@ Here is a screenshot of a push to a locally created repo using the above steps:
 Install the stable version of deploy-scripts to your home directory
 
 ```bash
-(venv) ~/ds_test/django_project $ git clone --single-branch --branch 0.5.0 --depth=1 git@github.com:loanstreet/deploy-scripts.git $HOME/.deploy-scripts/0.5.0
+(venv) ~/ds_test/django_project $ git clone --single-branch --branch 0.6.0 --depth=1 git@github.com:loanstreet/deploy-scripts.git $HOME/.deploy-scripts/0.6.0
 ```
 
 Here is a screenshot of deploy-scripts being downloaded to the home directory
@@ -81,7 +81,7 @@ Add deploy scripts to your project
 ```bash
 # Run the command to install deploy scripts to the project. The usage is 
 # sh install.sh [project-type] [project-root]
-(venv) ~/ds_test/django_project $ sh ~/.deploy-scripts/0.5.0/installer/install.sh python ~/ds_test/django_project
+(venv) ~/ds_test/django_project $ sh ~/.deploy-scripts/0.6.0/installer/install.sh python ~/ds_test/django_project
 ```
 
 Here is a screenshot showing the addition of deploy-scripts file to your project. By default, it's installed under a directory called deploy/ in the root of the project
