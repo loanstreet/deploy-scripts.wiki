@@ -94,7 +94,7 @@ Deployment is configured mainly through editing project-wide variables in `deplo
 
 In our case we will use 'development' as the environment name.
 
-Any other project specific configuration may be done in files places in the `assets/` directory in `deploy/environments/[environment name]/assets/`. In this example, we are using uwsgi to serve the app, and we configure the relevant `uwsgi.ini` in the assets directory that will be used for it.
+Any other project specific configuration may be done in files placed in the `assets/` directory in `deploy/environments/[environment name]/assets/`. In this example, we are using uwsgi to serve the app, and we configure the relevant `uwsgi.ini` in the assets directory that will be used for it.
 
 ```bash
 # Set the variables in deploy/app-config.sh
@@ -164,7 +164,7 @@ Here are the screenshots that show the demo project being deployed.
 
 ![](https://infra.finology.com.my/django-deploy/deployment-4.png)
 
-You can verify that the app is being served by doing to [http://127.0.0.1:9000/](http://127.0.0.1:9000/)
+You can verify that the app is being served by going to [http://127.0.0.1:9000/](http://127.0.0.1:9000/)
 
 # Dockerization
 
