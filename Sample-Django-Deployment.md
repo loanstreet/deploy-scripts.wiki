@@ -67,7 +67,7 @@ Here is a screenshot of a push to a locally created repo using the above steps:
 Install the stable version of deploy-scripts to your home directory
 
 ```bash
-(venv) ~/ds_test/django_project $ git clone --single-branch --branch 0.6.0 --depth=1 git@github.com:loanstreet/deploy-scripts.git $HOME/.deploy-scripts/0.6.0
+(venv) ~/ds_test/django_project $ git clone --single-branch --branch 0.6.0 https://github.com/loanstreet/loanstreet/deploy-scripts.git $HOME/.deploy-scripts/0.6.0
 ```
 
 Here is a screenshot of deploy-scripts being downloaded to the home directory
